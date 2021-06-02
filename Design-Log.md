@@ -12,6 +12,8 @@ Design Log: https://docs.google.com/spreadsheets/d/15uxycLl-7CB8KB09IDABg1fFnbQ_
 
 Other Northwestern PhD Related Links can be found at the bottom of the readme of: https://github.com/gobid/gdasu-hci-research
 
+---
+
 Past Canvases (Buildup Work):
 
 Practice PRC: https://docs.google.com/spreadsheets/d/18kzTyGKH8-iSNtqFjTSiqQnRBO5C35LlClzYKBOnmkA/edit
