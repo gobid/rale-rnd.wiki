@@ -5,7 +5,13 @@ large scale sensemaking study OR scaffolded exercises
 Canvases (covers problems and questions, design arguments for solutions and answers, literary justification, system and study design, results, discussion, conclusion):
 
 PRC: https://docs.google.com/spreadsheets/d/1_O1qhO9muiFK1YsU5w4_fcA4WjrpCvgjQ3fmmr5jueQ/
+
 RRC: https://docs.google.com/spreadsheets/d/1wbFHCqBLBC4737IDeY-Z-GMIqX3pqquw3y3H5tSMChU/
+
+Design Log: https://docs.google.com/spreadsheets/d/15uxycLl-7CB8KB09IDABg1fFnbQ_GHp7k6nPxexefrg/edit#gid=1224640532 and move tab by tab to the left
+
+Other Northwestern PhD Related Links can be found at the bottom of the readme of: https://github.com/gobid/gdasu-hci-research
+
 Past Canvases (Buildup Work):
 
 Practice PRC: https://docs.google.com/spreadsheets/d/18kzTyGKH8-iSNtqFjTSiqQnRBO5C35LlClzYKBOnmkA/edit
@@ -71,4 +77,3 @@ Iterated Procedure and Measures: https://docs.google.com/document/d/1wsmIVS-YSV-
 
 Phase 5: Design Patterns and Architecture Profiling, Tech Work to Fix Isopleth, to Help Intermediate Developers Learn This Last Bottleneck
 
-see https://docs.google.com/spreadsheets/d/15uxycLl-7CB8KB09IDABg1fFnbQ_GHp7k6nPxexefrg/edit#gid=1224640532 and move tab by tab to the left
